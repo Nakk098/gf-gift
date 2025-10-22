@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love from nak</title>
+    <link rel="stylesheet" href="gift gf.css">
+    <style>
+        /* New CSS for the play button */
+        .play-button-container {
+            grid-area: button; /* Use the same grid area as the old button */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: auto;
+            cursor: pointer;
+            font-size: 40px; /* Adjust size as needed for the emoji */
+            color: white; /* Color for the emoji/text */
+            background-color: transparent; /* Make background transparent */
+            border: none; /* No border for the container */
+            padding: 10px;
+            border-radius: 50%; /* Makes it circular */
+            transition: transform 0.2s; /* Smooth hover effect */
+        }
+        .play-button-container:hover {
+            transform: scale(1.1); /* Slightly enlarge on hover */
+        }
+    </style>
+</head>
+<body>
+    
+    <audio id="myAudio" autoplay muted loop>
+        <source src="mygirl.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    
+    <div class="container">
+        <div class="box box-top-left">
+            <img src="Mygirl.jpg" alt="Image 1">
+        </div>
+        
+        <div class="text text-top-right">
+            Hi beautiful woman, kind woman, strong woman, I love you so mush >>Thina!<<💋 , my beautiful one.
+        </div>
+        
+        <div class="play-button-container" onclick="document.getElementById('myAudio').muted = false; document.getElementById('myAudio').play()">
+        -->>❤️<<-- </div>
+        
+        <div class="text text-bottom-left">
+            Hopefully, we can be together for even longer, until we grow old together if necessary, lol. If you have any problems, tell me, and we'll face them together, okay, honey.
+        </div>
+        <div class="box box-bottom-right">
+            <img src="MY girl copy.jpg" alt="Image 2">
+        </div>
+        <div class="text text-bottom">
+            Miss you  so much, you know! you are my everything i love you more than myself than my life, jgg nham matcha tt ott🤭, my beautiful one.
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', (event) => {
+            const audio = document.getElementById('myAudio');
+            
+            // Try to start playing (which should work because it's muted)
+            audio.play().then(() => {
+                // If successful, the audio is playing muted.
+            }).catch(error => {
+                // Autoplay blocked. User must click the play button.
+                console.log("Autoplay failed. User must click the play button to start music.");
+            });
+        });
+    </script>
+</body>
+</html>
